@@ -62,5 +62,8 @@
 </table>
 
 <br/>
+<p align="center">
+  <img src="./assets/iunocutie.png" alt="iunocutie" width="180" />
+</p>
 <p align="center"><ins>𝙇𝙚𝙩 𝙪𝙨 𝙣𝙤𝙩 𝙗𝙚𝙘𝙤𝙢𝙚 𝙬𝙚𝙖𝙧𝙮 𝙞𝙣 𝙙𝙤𝙞𝙣𝙜 𝙜𝙤𝙤𝙙, 𝙛𝙤𝙧 𝙖𝙩 𝙩𝙝𝙚 𝙥𝙧𝙤𝙥𝙚𝙧 𝙩𝙞𝙢𝙚 𝙬𝙚 𝙬𝙞𝙡𝙡 𝙧𝙚𝙖𝙥 𝙖 𝙝𝙖𝙧𝙫𝙚𝙨𝙩 𝙞𝙛 𝙬𝙚 𝙙𝙤 𝙣𝙤𝙩 𝙜𝙞𝙫𝙚 𝙪𝙥.</ins> 
 - ɢᴀʟᴀᴛɪᴀɴꜱ 6:9</p>
